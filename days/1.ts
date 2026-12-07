@@ -42,7 +42,7 @@
 * Analysez votre liste d’identifiants. Quel résultat obtenez-vous en multipliant entre eux les trois identifiants qui apparaissent le plus souvent ?
  */
 
-import { star_1, trial_1 } from "../../data";
+import { star_1, trial_1 } from "../data";
 
 function compareNumbers(a: number, b: number): number {
     return a - b;
